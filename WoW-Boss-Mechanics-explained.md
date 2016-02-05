@@ -18,5 +18,5 @@ There are two major types of how the Boss Mechanics were implemented but in addi
 <br> Now it gets more complex, the third option I present to you looks to most people of a combination of the two previously explained types.
 <br> Like the name I chose, you can definitively say they are Timed Mechanics but with the addition that there are multiple of those at the same encounter and they tend to overlap each other from time to time.
 <br> Because Bosses can usually not cast multiple Spells at the same time (just like players) they _queue up_ and fire instantly after each other - this is why I said it looks like a combination of Timed Mechanics and Cooldowns.
-<br> Therefore I sometimes also refrain to such as **Patterns**, because in a sense you could think of the Boss Mechanics to follow a certain Pattern - like the first 1-3 Spells are on time x, but at the fourth cast Spells are overlapping and therefore delaying itself.
+<br> Therefore I sometimes also refer to such as **Patterns**, because in a sense you could think of the Boss Mechanics to follow a certain Pattern - like the first 1-3 Spells are on time x, but at the fourth cast Spells are overlapping and therefore delaying itself.
 <br> An example for bosses using Patterns: _Nefarian_ / [_Kazrogal_](https://github.com/MOUZU/DBM-Feenix-2.4.3---Hyjal/blob/master/DBM_Hyjal/Kazrogal.lua)
