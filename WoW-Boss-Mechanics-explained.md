@@ -2,6 +2,7 @@
 #### and why Bossmods can't predict everything perfectly.
 
 There are two major types of how the Boss Mechanics were implemented but in addition to that there are also a few exceptions which makes our work to predict the AI behaviour more difficult.
+<br> I therefore try to sum up _my thoughts and experiences_ on those types in the following section:
 
 1. **Timed Mechanic**
 <br> That's basically what everyone think of all the mechanics - which is just wrong. 
