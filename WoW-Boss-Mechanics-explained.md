@@ -1,4 +1,4 @@
-### An Explanation on the different types of Boss Mechanic Scripts
+### Different types of Boss Mechanic Scripts
 #### and why Bossmods can't predict everything perfectly.
 
 There are two major types of how the Boss Mechanics were implemented but in addition to that there are also a few exceptions which makes our work to predict the AI behaviour more difficult.
